@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "V3ENnVb4y+M=",
+  "success": true,
+  "projectFilePath": "D:\\Elmah.io\\NdjsonComparison\\NdjsonApiNet10\\NdjsonApiNet10.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\aliha\\.nuget\\packages\\microsoft.netcore.app.ref\\10.0.15\\microsoft.netcore.app.ref.10.0.15.nupkg.sha512",
+    "C:\\Users\\aliha\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\10.0.15\\microsoft.windowsdesktop.app.ref.10.0.15.nupkg.sha512",
+    "C:\\Users\\aliha\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\10.0.15\\microsoft.aspnetcore.app.ref.10.0.15.nupkg.sha512",
+    "C:\\Users\\aliha\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\10.0.15\\microsoft.netcore.app.host.win-x64.10.0.15.nupkg.sha512"
+  ],
+  "logs": []
+}
