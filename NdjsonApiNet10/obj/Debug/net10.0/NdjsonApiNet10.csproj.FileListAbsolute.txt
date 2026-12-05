@@ -40,3 +40,4 @@ D:\Elmah.io\NdjsonComparison\NdjsonApiNet10\obj\Debug\net10.0\NdjsonApiNet10.pdb
 D:\Elmah.io\NdjsonComparison\NdjsonApiNet10\obj\Debug\net10.0\NdjsonApiNet10.genruntimeconfig.cache
 D:\Elmah.io\NdjsonComparison\NdjsonApiNet10\obj\Debug\net10.0\ref\NdjsonApiNet10.dll
 D:\Elmah.io\NdjsonComparison\NdjsonApiNet10\obj\Debug\net10.0\NdjsonAp.45CD5CC6.Up2Date
+D:\Elmah.io\NdjsonComparison\NdjsonApiNet10\obj\Debug\net10.0\NdjsonApiNet10.sourcelink.json

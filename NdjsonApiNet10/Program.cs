@@ -25,6 +25,7 @@ app.MapGet("/products/stream", async (HttpContext context) =>
     }
 });
 
+app.Run();
 static async IAsyncEnumerable<Product> GetProductsAsync(
     [System.Runtime.CompilerServices.EnumeratorCancellation]
     CancellationToken cancellationToken = default)

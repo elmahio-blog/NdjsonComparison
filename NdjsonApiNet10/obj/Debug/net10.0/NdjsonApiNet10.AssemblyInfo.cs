@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("NdjsonApiNet10")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d55316b0a5887ae7576a5f5f5780cf60e4d46bf2")]
 [assembly: System.Reflection.AssemblyProductAttribute("NdjsonApiNet10")]
 [assembly: System.Reflection.AssemblyTitleAttribute("NdjsonApiNet10")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
